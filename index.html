@@ -1,0 +1,197 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Initial Setup Checklist</title>
+  <style>
+    :root {
+      --primary: #0b1e33;
+      --secondary: #475569;
+      --accent: #3b82f6;
+      --bg: #f4f6f9;
+      --card-bg: #ffffff;
+      --border: #e2e8f0;
+      --step-bg: #eff6ff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      font-family: 'Inter', -apple-system, sans-serif;
+      color: var(--primary);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .checklist-container {
+      background: var(--card-bg);
+      max-width: 650px;
+      width: 100%;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      margin-bottom: 25px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 25px;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+      color: var(--primary);
+      text-transform: uppercase;
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 15px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: background 0.2s;
+    }
+
+    .step-number {
+      background: var(--step-bg);
+      color: var(--accent);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    .step-content h3 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+      color: var(--primary);
+    }
+
+    .step-content p {
+      font-size: 0.9rem;
+      line-height: 1.4;
+      color: var(--secondary);
+    }
+
+    .highlight {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .controls {
+      width: 100%;
+      max-width: 650px;
+      display: flex;
+      justify-content: center;
+      padding-bottom: 20px;
+    }
+
+    .btn-download {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 12px 32px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .btn-download:hover { 
+      opacity: 0.9; 
+      transform: translateY(-1px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    /* Print styles */
+    @media print {
+      body { background: white; padding: 0; }
+      .controls { display: none; }
+      .checklist-container { 
+        box-shadow: none; 
+        border: none; 
+        padding: 0; 
+        width: 100%; 
+        max-width: 100%; 
+      }
+      .step-item { border: 1px solid #eee; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="checklist-container">
+    <header>
+      <h1>Initial Setup Before Each Client</h1>
+    </header>
+
+    <div class="steps-list">
+      <div class="step-item">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <h3>Install the bit</h3>
+          <p>Make sure it is tightened with the wrench, but <span class="highlight">without excessive force</span>.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <h3>Select the direction</h3>
+          <p>Reverse switch — arrow <span class="highlight">COUNTER‑CLOCKWISE</span>.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <h3>Set the speed</h3>
+          <p>For the first practice on a tip: <span class="highlight">10,000 – 15,000 RPM</span>.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <h3>Test on yourself</h3>
+          <p>Bring the running bit close to the back of your palm (without touching). Sensation should be <span class="highlight">comfortable</span>, vibration minimal.</p>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-number">5</div>
+        <div class="step-content">
+          <h3>Take a stable position</h3>
+          <p>Seat the client, establish your own support, <span class="highlight">secure the client’s hand</span>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn-download" onclick="window.print()">
+      Download Checklist (PDF)
+    </button>
+  </div>
+
+</body>
